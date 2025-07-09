@@ -45,7 +45,7 @@ export default {
       return createElement(RawText, { props });
     }
     case TokenKind.typeIdentifier: {
-      const props = { identifier: this.identifier };
+      const props = { identifier: this.identifier, preciseIdentifier: this.preciseIdentifier };
       return createElement(LinkableToken, {
         class: 'type-identifier-link',
         props,
@@ -85,6 +85,10 @@ export default {
       required: true,
     },
     identifier: {
+      type: String,
+      required: false,
+    },
+    preciseIdentifier: {
       type: String,
       required: false,
     },

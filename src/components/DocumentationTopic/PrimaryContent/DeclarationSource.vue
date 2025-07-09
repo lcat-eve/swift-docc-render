@@ -202,6 +202,7 @@ export default {
   methods: {
     propsFor(token) {
       return {
+        ...token,
         kind: token.kind,
         identifier: token.identifier,
         text: token.text,
