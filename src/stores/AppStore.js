@@ -19,7 +19,7 @@ const supportsAutoColorScheme = (typeof window.matchMedia !== 'undefined') && [
   'no-preference',
 ].some(scheme => window.matchMedia(`(prefers-color-scheme: ${scheme})`).matches);
 
-const defaultColorScheme = supportsAutoColorScheme ? ColorScheme.auto : ColorScheme.light;
+const defaultColorScheme = ColorScheme.light;
 
 export default {
   state: {

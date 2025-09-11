@@ -45,6 +45,7 @@
         v-if="hasMenuItems"
         class="nav-menu-settings"
       >
+        <ColorSchemeToggle style="margin-right: 20px;" />
         <LanguageToggle
           v-if="hasLanguageToggle"
           :interfaceLanguage="interfaceLanguage"
@@ -69,6 +70,7 @@ import { BreakpointName } from 'docc-render/utils/breakpoints';
 import SidenavIcon from 'theme/components/Icons/SidenavIcon.vue';
 import { SIDEBAR_HIDE_BUTTON_ID } from 'docc-render/constants/sidebar';
 import { baseNavOpenSidenavButtonId } from 'docc-render/constants/nav';
+import ColorSchemeToggle from 'docc-render/components/ColorSchemeToggle.vue';
 import LanguageToggle from './DocumentationNav/LanguageToggle.vue';
 
 export default {
@@ -78,6 +80,7 @@ export default {
     NavBase,
     NavMenuItems,
     LanguageToggle,
+    ColorSchemeToggle,
   },
   props: {
     isDark: {
